@@ -1,0 +1,504 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Apply Now - Max Green Skill Development</title>
+    <meta name="description" content="Apply for green skill development courses at Max Green">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/leaf.png">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(27, 94, 32, 0.9), rgba(46, 125, 50, 0.9)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        .application-section {
+            padding: 100px 0;
+        }
+        
+        .application-steps {
+            background: var(--bg-light);
+            padding: 60px 0;
+        }
+        
+        .step-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            height: 100%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--accent-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        .step-card h4 {
+            color: var(--dark-green);
+            margin-bottom: 15px;
+        }
+        
+        .application-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(46, 125, 50, 0.08);
+        }
+        
+        .form-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .form-section-title {
+            color: var(--dark-green);
+            font-size: 24px;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--primary-green);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        
+        .form-control, .form-select {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 12px 15px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        
+        .form-control:focus, .form-select:focus {
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 0.2rem rgba(46, 125, 50, 0.25);
+        }
+        
+        .form-check-label {
+            color: var(--text-light);
+        }
+        
+        .required-field::after {
+            content: " *";
+            color: #dc3545;
+        }
+        
+        .file-upload {
+            border: 2px dashed #ddd;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .file-upload:hover {
+            border-color: var(--primary-green);
+            background: rgba(46, 125, 50, 0.05);
+        }
+        
+        .file-upload i {
+            font-size: 40px;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+        
+        .course-options {
+            margin-top: 30px;
+        }
+        
+        .course-option-card {
+            border: 2px solid #eee;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .course-option-card:hover, .course-option-card.selected {
+            border-color: var(--primary-green);
+            background: rgba(46, 125, 50, 0.05);
+        }
+        
+        .course-option-card h5 {
+            color: var(--dark-green);
+            margin-bottom: 10px;
+        }
+        
+        .course-details {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <!-- Same header as index.html -->
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Apply Now</h1>
+            <p>Start your journey towards a sustainable career with Max Green</p>
+        </div>
+    </section>
+
+    <!-- Application Steps -->
+    <section class="application-steps">
+        <div class="container">
+            <div class="section-title">
+                <div class="subtitle">Simple Process</div>
+                <h2>Application <span>Steps</span></h2>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>Choose Your Course</h4>
+                        <p>Select from our wide range of green skill development courses</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>Fill Application</h4>
+                        <p>Complete the online application form with your details</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>Submit Documents</h4>
+                        <p>Upload required documents for verification</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h4>Get Enrolled</h4>
+                        <p>Receive confirmation and start your green career journey</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="application-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="application-form">
+                        <div class="section-title text-left">
+                            <div class="subtitle">Start Your Application</div>
+                            <h2>Admission <span>Form</span></h2>
+                        </div>
+                        
+                        <form id="admissionForm">
+                            <!-- Personal Information -->
+                            <div class="form-section">
+                                <h3 class="form-section-title">Personal Information</h3>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label class="form-label required-field">First Name</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label class="form-label required-field">Last Name</label>
+                                            <input type="text" class="form-control" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label class="form-label required-field">Date of Birth</label>
+                                            <input type="date" class="form-control" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label class="form-label required-field">Gender</label>
+                                            <select class="form-select" required>
+                                                <option value="">Select Gender</option>
+                                                <option value="male">Male</option>
+                                                <option value="female">Female</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label class="form-label required-field">Email Address</label>
+                                            <input type="email" class="form-control" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label class="form-label required-field">Phone Number</label>
+                                            <input type="tel" class="form-control" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label required-field">Full Address</label>
+                                    <textarea class="form-control" rows="3" required></textarea>
+                                </div>
+                            </div>
+                            
+                            <!-- Course Selection -->
+                            <div class="form-section">
+                                <h3 class="form-section-title">Course Selection</h3>
+                                
+                                <div class="course-options">
+                                    <div class="course-option-card" onclick="selectCourse(this)">
+                                        <h5>Solar Panel Installation & Maintenance</h5>
+                                        <div class="course-details">
+                                            <span>12 Weeks</span>
+                                            <span>$499</span>
+                                            <span>Beginner Level</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="course-option-card" onclick="selectCourse(this)">
+                                        <h5>Organic Farming & Permaculture</h5>
+                                        <div class="course-details">
+                                            <span>16 Weeks</span>
+                                            <span>$399</span>
+                                            <span>Intermediate Level</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="course-option-card" onclick="selectCourse(this)">
+                                        <h5>Green Building & Sustainable Architecture</h5>
+                                        <div class="course-details">
+                                            <span>20 Weeks</span>
+                                            <span>$599</span>
+                                            <span>Advanced Level</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="course-option-card" onclick="selectCourse(this)">
+                                        <h5>Advanced Recycling & Waste Reduction</h5>
+                                        <div class="course-details">
+                                            <span>10 Weeks</span>
+                                            <span>$349</span>
+                                            <span>Beginner Level</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group mt-4">
+                                    <label class="form-label">Preferred Start Date</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Study Mode</label>
+                                    <select class="form-select">
+                                        <option value="">Select Mode</option>
+                                        <option value="online">Online</option>
+                                        <option value="onsite">On-site</option>
+                                        <option value="hybrid">Hybrid</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <!-- Educational Background -->
+                            <div class="form-section">
+                                <h3 class="form-section-title">Educational Background</h3>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Highest Education Level</label>
+                                    <select class="form-select">
+                                        <option value="">Select Education Level</option>
+                                        <option value="highschool">High School</option>
+                                        <option value="diploma">Diploma</option>
+                                        <option value="bachelors">Bachelor's Degree</option>
+                                        <option value="masters">Master's Degree</option>
+                                        <option value="phd">PhD</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Field of Study</label>
+                                    <input type="text" class="form-control" placeholder="e.g., Environmental Science, Engineering, etc.">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Previous Experience (if any)</label>
+                                    <textarea class="form-control" rows="3" placeholder="Describe any relevant work or volunteer experience"></textarea>
+                                </div>
+                            </div>
+                            
+                            <!-- Documents Upload -->
+                            <div class="form-section">
+                                <h3 class="form-section-title">Required Documents</h3>
+                                
+                                <div class="file-upload" onclick="document.getElementById('cvUpload').click()">
+                                    <i class="fas fa-file-upload"></i>
+                                    <h5>Upload CV/Resume</h5>
+                                    <p>PDF or DOC file, maximum 2MB</p>
+                                    <input type="file" id="cvUpload" accept=".pdf,.doc,.docx" hidden>
+                                </div>
+                                
+                                <div class="file-upload mt-3" onclick="document.getElementById('idUpload').click()">
+                                    <i class="fas fa-id-card"></i>
+                                    <h5>Upload ID Proof</h5>
+                                    <p>Passport, Driver's License, or National ID</p>
+                                    <input type="file" id="idUpload" accept=".pdf,.jpg,.jpeg,.png" hidden>
+                                </div>
+                                
+                                <div class="file-upload mt-3" onclick="document.getElementById('eduUpload').click()">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <h5>Upload Educational Certificates</h5>
+                                    <p>Highest degree/diploma certificates</p>
+                                    <input type="file" id="eduUpload" accept=".pdf,.jpg,.jpeg,.png" hidden>
+                                </div>
+                            </div>
+                            
+                            <!-- Terms and Submit -->
+                            <div class="form-section">
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" id="terms" required>
+                                    <label class="form-check-label" for="terms">
+                                        I agree to the <a href="#" style="color: var(--primary-green);">Terms and Conditions</a> and <a href="#" style="color: var(--primary-green);">Privacy Policy</a> of Max Green Skill Development Organization
+                                    </label>
+                                </div>
+                                
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" id="newsletter">
+                                    <label class="form-check-label" for="newsletter">
+                                        I would like to receive updates about courses, events, and green career opportunities
+                                    </label>
+                                </div>
+                                
+                                <button type="submit" class="btn-primary btn-lg w-100">
+                                    Submit Application <i class="fas fa-paper-plane"></i>
+                                </button>
+                                
+                                <p class="text-center mt-3" style="color: var(--text-light); font-size: 14px;">
+                                    Our admissions team will contact you within 3-5 business days
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Same footer as index.html -->
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        function selectCourse(element) {
+            // Remove selected class from all cards
+            document.querySelectorAll('.course-option-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            
+            // Add selected class to clicked card
+            element.classList.add('selected');
+        }
+        
+        $(document).ready(function(){
+            // Form submission
+            $('#admissionForm').submit(function(e){
+                e.preventDefault();
+                
+                // Check if a course is selected
+                const selectedCourse = document.querySelector('.course-option-card.selected');
+                if(!selectedCourse) {
+                    alert('Please select a course to apply for.');
+                    return;
+                }
+                
+                // Check terms agreement
+                if(!document.getElementById('terms').checked) {
+                    alert('You must agree to the Terms and Conditions to proceed.');
+                    return;
+                }
+                
+                // In a real application, you would send the form data to a server here
+                alert('Thank you for your application! We will review your submission and contact you soon.');
+                $('#admissionForm')[0].reset();
+                
+                // Remove selected class from course cards
+                document.querySelectorAll('.course-option-card').forEach(card => {
+                    card.classList.remove('selected');
+                });
+            });
+            
+            // File upload feedback
+            $('.file-upload input[type="file"]').change(function(){
+                const fileName = $(this).val().split('\\').pop();
+                if(fileName) {
+                    $(this).closest('.file-upload').find('h5').html(`Uploaded: ${fileName}`);
+                    $(this).closest('.file-upload').css({
+                        'border-color': 'var(--primary-green)',
+                        'background': 'rgba(46, 125, 50, 0.05)'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
